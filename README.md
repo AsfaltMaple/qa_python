@@ -36,3 +36,4 @@
 4. Добавлен тест для метода get_books_genre. Создаем несколько книг и проверяем, что эти книги попали в словарь
 
 5. Удален тест test_get_books_with_specific_genre_not_for_children. Получение книги определенного жанра проверяется в test_add_new_book_add_1book_existing_genre; что определенные жанры подходят для детей проверяется в тесте test_get_books_for_children_fantasy_cartoon_comedy_for_children, а то, что книги с жанрами для взрослых не подходят для детей в test_get_books_for_children_horror_and_detective_not_for_children
+
